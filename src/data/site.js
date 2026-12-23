@@ -1,0 +1,148 @@
+export const company = {
+  name: 'SprentAI',
+  legalName: 'SprentAI Inc.',
+  tagline: 'Software development and AI training, engineered as one system.',
+  email: 'hello@sprentai.example',
+  phone: '+1 (000) 000-0000',
+  phoneHref: 'tel:+10000000000',
+  hours: '9:00–18:00',
+  address: 'Your office address',
+}
+
+export const navPrimary = [
+  { to: '/technology', key: 'nav.technology' },
+  { to: '/domains', key: 'nav.domains' },
+  { to: '/cases', key: 'nav.cases' },
+  { to: '/services', key: 'nav.services' },
+  { to: '/movies', key: 'nav.movies' },
+  { to: '/news', key: 'nav.news' },
+  { to: '/column', key: 'nav.column' },
+  { to: '/company', key: 'nav.company' },
+  { to: '/faq', key: 'nav.faq' },
+]
+
+export const newsItems = [
+  {
+    slug: 'winter-hours-2026',
+    date: '2026.12.08',
+    category: 'Company',
+    title: 'Year-end operating hours',
+    body: 'SprentAI will operate on a reduced schedule from December 29 to January 3. Project delivery windows remain confirmed with each client team.',
+  },
+  {
+    slug: 'eval-lab-open',
+    date: '2026.10.30',
+    category: 'Media / Event',
+    title: 'SprentAI Evaluation Lab opens for private model reviews',
+    body: 'Clients can now book a closed evaluation sprint covering preference ranking, safety review, and task-level scoring before a production launch.',
+  },
+  {
+    slug: 'site-launch',
+    date: '2026.07.16',
+    category: 'Company',
+    title: 'Corporate website renewed',
+    body: 'We rebuilt the SprentAI website to explain our software practice and AI training operations in one place.',
+  },
+  {
+    slug: 'pilot-program',
+    date: '2026.06.22',
+    category: 'Service',
+    title: 'Free pilot program for new training projects',
+    body: 'New clients can start with a scoped labeling or evaluation pilot before committing to a full production workflow.',
+  },
+]
+
+export const columnItems = [
+  {
+    slug: 'what-is-ai-training',
+    date: '2026.11.03',
+    tags: ['AI training', 'Operations'],
+    title: 'What AI training operations actually include: workflow, quality, and launch criteria',
+    excerpt: 'A practical map of collection, annotation, review, evaluation, and the handoff into model training.',
+  },
+  {
+    slug: 'rlhf-quality',
+    date: '2025.07.20',
+    tags: ['RLHF', 'Quality'],
+    title: 'Why preference data is hard: disagreement, rater drift, and how to measure both',
+    excerpt: 'Human preference is useful only when the rubric, calibration, and audit loop are designed together.',
+  },
+  {
+    slug: 'eval-before-scale',
+    date: '2025.07.20',
+    tags: ['Evaluation', 'LLM'],
+    title: 'Evaluate before you scale: a scoring design for language and agent systems',
+    excerpt: 'How to turn product requirements into repeatable test sets, gold labels, and release gates.',
+  },
+  {
+    slug: 'multimodal-annotation',
+    date: '2025.06.18',
+    tags: ['Multimodal', 'Annotation'],
+    title: 'Multimodal labeling without broken context: image, audio, and document workflows',
+    excerpt: 'Cross-modal tasks fail when each asset is labeled in isolation. Here is a tighter operating model.',
+  },
+  {
+    slug: 'roi-ai-ops',
+    date: '2025.06.18',
+    tags: ['Cost', 'Planning'],
+    title: 'How to estimate AI training cost: people, review depth, and software overhead',
+    excerpt: 'A simple model for comparing in-house labeling, vendor operations, and a hybrid delivery team.',
+  },
+  {
+    slug: 'tooling-quality',
+    date: '2025.05.25',
+    tags: ['Software', 'Tools'],
+    title: 'The labeling tool changes the label: interface design for consistent training data',
+    excerpt: 'Why custom review software often improves quality more than adding extra annotators.',
+  },
+]
+
+export const services = [
+  {
+    slug: 'training-ops',
+    title: 'AI Training Operations',
+    summary: 'Managed labeling, ranking, transcription, and review teams with calibrated guidelines.',
+  },
+  {
+    slug: 'evaluation',
+    title: 'Model Evaluation',
+    summary: 'Task benches, red-team reviews, and release scoring for language, vision, and agent systems.',
+  },
+  {
+    slug: 'software',
+    title: 'Custom Software',
+    summary: 'Internal tools, annotation consoles, data pipelines, and production applications.',
+  },
+  {
+    slug: 'platforms',
+    title: 'Training Platforms',
+    summary: 'Workflow software that connects datasets, reviewers, audits, and model feedback loops.',
+  },
+]
+
+export const domains = [
+  {
+    slug: 'language',
+    label: 'Language / LLM',
+    title: 'Language and LLM data',
+    text: 'Instruction data, preference ranking, safety review, and multilingual evaluation.',
+  },
+  {
+    slug: 'vision',
+    label: 'Vision',
+    title: 'Computer vision',
+    text: 'Detection, segmentation, OCR, and visual QA for products that cannot miss defects.',
+  },
+  {
+    slug: 'speech',
+    label: 'Speech / Audio',
+    title: 'Speech and audio',
+    text: 'Transcription, speaker turns, intent tags, and listening tests for voice products.',
+  },
+  {
+    slug: 'code',
+    label: 'Code / Agents',
+    title: 'Code and agents',
+    text: 'Unit-test grounded coding tasks, tool-use traces, and agent success criteria.',
+  },
+]
