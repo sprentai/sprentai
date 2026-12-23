@@ -1,6 +1,7 @@
 import PageHero from '../components/PageHero.jsx'
 import { useLang } from '../context/LanguageContext.jsx'
 import { company } from '../data/site.js'
+import SocialLinks from '../components/SocialLinks.jsx'
 
 export default function Company() {
   const { tx } = useLang()
@@ -53,6 +54,12 @@ export default function Company() {
                 <tr>
                   <th>MAIL</th>
                   <td>{company.email}</td>
+                </tr>
+                <tr>
+                  <th>Social</th>
+                  <td>
+                    <SocialLinks />
+                  </td>
                 </tr>
                 <tr>
                   <th>Business</th>

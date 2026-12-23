@@ -19,6 +19,7 @@ Edit `src/data/site.js`:
 - address
 - phone
 - email
+- social profile URLs in `socialLinks` (`href` only)
 
 Then connect the contact and download forms to a real inbox or backend.
 

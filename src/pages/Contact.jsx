@@ -2,6 +2,7 @@ import { useState } from 'react'
 import PageHero from '../components/PageHero.jsx'
 import { useLang } from '../context/LanguageContext.jsx'
 import { company } from '../data/site.js'
+import SocialLinks from '../components/SocialLinks.jsx'
 
 export default function Contact() {
   const { tx } = useLang()
@@ -25,6 +26,10 @@ export default function Contact() {
               MAIL : <a href={`mailto:${company.email}`}>{company.email}</a>
             </p>
             <p>{company.hours}</p>
+            <div className="contact-social">
+              <p className="eyebrow">{tx('footer.social')}</p>
+              <SocialLinks />
+            </div>
           </div>
           <form className="form" onSubmit={onSubmit}>
             <label>

@@ -9,6 +9,16 @@ export const company = {
   address: 'Your office address',
 }
 
+// After each account is created, paste the full profile URL into href.
+// Leave href empty until then. Only these URL letters need to change.
+export const socialLinks = [
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/company/sprentai/' },
+  { name: 'X', href: 'https://x.com/sprentai' },
+  { name: 'Facebook', href: 'https://www.facebook.com/sprentai' },
+  { name: 'Instagram', href: 'https://www.instagram.com/sprentai' },
+  { name: 'YouTube', href: 'https://www.youtube.com/channel/UC_x9-67Wrd5PyxJ-o7_Wj9w' },
+]
+
 export const navPrimary = [
   { to: '/technology', key: 'nav.technology' },
   { to: '/domains', key: 'nav.domains' },

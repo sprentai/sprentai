@@ -768,6 +768,34 @@ ul {
   gap: 16px;
 }
 
+.site-footer__social,
+.contact-social {
+  margin-top: 22px;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-links span {
+  color: #9b978d;
+}
+
+.site-footer .social-links a:hover,
+.contact-social .social-links a:hover,
+.table .social-links a:hover {
+  color: var(--orange);
+}
+
+.table .social-links {
+  margin-top: 0;
+}
+
 .page-hero {
   padding: 160px 0 48px;
   background: var(--bg-cream);

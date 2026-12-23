@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useLang } from '../context/LanguageContext.jsx'
 import { company } from '../data/site.js'
 import Logo from './Logo.jsx'
+import SocialLinks from './SocialLinks.jsx'
 
 export default function Footer() {
   const { tx } = useLang()
@@ -19,6 +20,10 @@ export default function Footer() {
           <p>
             MAIL : <a href={`mailto:${company.email}`}>{company.email}</a>
           </p>
+          <div className="site-footer__social">
+            <p className="eyebrow">{tx('footer.social')}</p>
+            <SocialLinks />
+          </div>
         </div>
         <div>
           <p className="eyebrow">{tx('footer.contents')}</p>

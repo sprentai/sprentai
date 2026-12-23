@@ -129,6 +129,7 @@ export const copy = {
       'SprentAI starts from the actual samples. We inspect the data, write the first rubric, and show a pilot result before a full program begins.',
     'contact.p3': 'Even for a new domain, start with a free training pilot and judge the output yourself.',
     'footer.contents': 'Contents',
+    'footer.social': 'Social',
     'page.technology': 'AI training method',
     'page.domains': 'Supported domains',
     'page.cases': 'Case studies',
