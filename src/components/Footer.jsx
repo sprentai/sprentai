@@ -21,7 +21,6 @@ export default function Footer() {
             MAIL : <a href={`mailto:${company.email}`}>{company.email}</a>
           </p>
           <div className="site-footer__social">
-            <p className="eyebrow">{tx('footer.social')}</p>
             <SocialLinks />
           </div>
         </div>

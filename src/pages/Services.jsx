@@ -13,8 +13,8 @@ export default function Services() {
           <p className="lead">{tx('products.body')}</p>
           <div className="service-grid" style={{ marginTop: 40 }}>
             {services.map((item, index) => (
-              <article className="service-card" key={item.slug} id={item.slug}>
-                <div className={`thumb t${index + 2}`} />
+              <article className={`service-card${index === 0 ? ' service-card--visual' : ''}${index === 1 ? ' service-card--visual-2' : ''}${index === 2 ? ' service-card--visual-3' : ''}${index === 3 ? ' service-card--visual-4' : ''}`} key={item.slug} id={item.slug}>
+                <div className={`thumb t${index + 2}${index === 0 ? ' thumb--service' : ''}${index === 1 ? ' thumb--service-2' : ''}${index === 2 ? ' thumb--service-3' : ''}${index === 3 ? ' thumb--service-4' : ''}`} />
                 <div className="card-body">
                   <h3>{item.title}</h3>
                   <p>{item.summary}</p>

@@ -22,7 +22,7 @@ export default function Movies() {
         <div className="wrap movie-grid">
           {films.map((film, index) => (
             <article className="movie-card" key={film.title}>
-              <div className={`thumb t${index + 3}`} />
+              <div className={`thumb t${index + 3}${index === 0 ? ' thumb--movie' : ''}${index === 1 ? ' thumb--movie-2' : ''}`} />
               <div className="card-body">
                 <h3>{film.title}</h3>
                 <p>{film.text}</p>

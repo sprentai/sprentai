@@ -16,15 +16,15 @@ export default function ContactBand() {
           <p>{tx('contact.p3')}</p>
         </div>
         <div className="contact-band__actions">
-          <Link to="/flow" className="cta-card">
+          <Link to="/flow" className="cta-card cta-card--flow">
             <span>Flow</span>
             <strong>{tx('nav.flow')}</strong>
           </Link>
-          <Link to="/contact" className="cta-card">
+          <Link to="/contact" className="cta-card cta-card--contact">
             <span>Contact</span>
             <strong>{tx('nav.contact')}</strong>
           </Link>
-          <Link to="/download" className="cta-card">
+          <Link to="/download" className="cta-card cta-card--download">
             <span>Download</span>
             <strong>{tx('nav.download')}</strong>
           </Link>
