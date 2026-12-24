@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import HeroObject from '../components/HeroObject.jsx'
 import { useLang } from '../context/LanguageContext.jsx'
 import { columnItems, domains, newsItems, services } from '../data/site.js'
 
@@ -10,8 +9,13 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="hero__scene">
-          <div className="hero__glow" />
-          <HeroObject />
+          <img
+            className="hero__banner"
+            src="/hero-banner.png"
+            alt=""
+            width="1672"
+            height="941"
+          />
         </div>
         <div className="wrap hero__copy">
           <h1>{tx('hero.kicker')}</h1>
@@ -30,8 +34,15 @@ export default function Home() {
       </section>
 
       <section className="about">
-        <div className="wrap about__grid">
-          <div>
+        <div className="about__visual-frame">
+          <img
+            className="about__visual"
+            src="/about-visual.png"
+            alt=""
+            width="1217"
+            height="1292"
+          />
+          <div className="about__lead">
             <h2>
               {tx('about.title1')}
               <br />
@@ -41,11 +52,11 @@ export default function Home() {
               Innovation Begins <em>with Training.</em>
             </p>
           </div>
-          <div className="about__copy">
-            {['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9'].map((key) => (
-              <p key={key}>{tx(`about.${key}`)}</p>
-            ))}
-          </div>
+        </div>
+        <div className="about__copy">
+          {['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8', 'p9'].map((key) => (
+            <p key={key}>{tx(`about.${key}`)}</p>
+          ))}
         </div>
       </section>
 
@@ -104,7 +115,10 @@ export default function Home() {
           </div>
           <div className="number-grid">
             {[1, 2, 3, 4].map((n) => (
-              <article className="number-card" key={n}>
+              <article
+                className={`number-card${n === 1 ? ' number-card--visual' : ''}${n === 2 ? ' number-card--visual-2' : ''}${n === 3 ? ' number-card--visual-3' : ''}${n === 4 ? ' number-card--visual-4' : ''}`}
+                key={n}
+              >
                 <span>
                   （0{n}） {tx(`numbers.${n}.en`)}
                 </span>
@@ -128,7 +142,7 @@ export default function Home() {
           </div>
           <div className="business-grid">
             {[1, 2, 3, 4].map((n) => (
-              <article className="biz-card" key={n}>
+              <article className={`biz-card${n === 1 ? ' biz-card--visual' : ''}${n === 2 ? ' biz-card--visual-2' : ''}${n === 3 ? ' biz-card--visual-3' : ''}${n === 4 ? ' biz-card--visual-4' : ''}`} key={n}>
                 <p className="kicker">0{n}</p>
                 <p className="en">{tx(`business.${n}.kicker`)}</p>
                 <h3>{tx(`business.${n}.title`)}</h3>
@@ -139,7 +153,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section cream">
+      <section className="section cream cases-section">
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow">{tx('cases.label')}</p>
@@ -165,8 +179,8 @@ export default function Home() {
           </div>
           <div className="domain-grid">
             {domains.map((item, index) => (
-              <Link className="domain-card" to="/domains" key={item.slug}>
-                <div className={`thumb t${index + 1}`} />
+              <Link className={`domain-card${index === 0 ? ' domain-card--visual' : ''}${index === 1 ? ' domain-card--visual-2' : ''}${index === 2 ? ' domain-card--visual-3' : ''}${index === 3 ? ' domain-card--visual-4' : ''}`} to="/domains" key={item.slug}>
+                <div className={`thumb t${index + 1}${index === 0 ? ' thumb--visual' : ''}${index === 1 ? ' thumb--visual-2' : ''}${index === 2 ? ' thumb--visual-3' : ''}${index === 3 ? ' thumb--visual-4' : ''}`} />
                 <div className="card-body">
                   <p className="en">{item.label}</p>
                   <h3>{item.title}</h3>
@@ -191,8 +205,8 @@ export default function Home() {
           </div>
           <div className="service-grid">
             {services.map((item, index) => (
-              <Link className="service-card" to="/services" key={item.slug}>
-                <div className={`thumb t${index + 2}`} />
+              <Link className={`service-card${index === 0 ? ' service-card--visual' : ''}${index === 1 ? ' service-card--visual-2' : ''}${index === 2 ? ' service-card--visual-3' : ''}${index === 3 ? ' service-card--visual-4' : ''}`} to="/services" key={item.slug}>
+                <div className={`thumb t${index + 2}${index === 0 ? ' thumb--service' : ''}${index === 1 ? ' thumb--service-2' : ''}${index === 2 ? ' thumb--service-3' : ''}${index === 3 ? ' thumb--service-4' : ''}`} />
                 <div className="card-body">
                   <h3>{item.title}</h3>
                   <p>{item.summary}</p>
@@ -205,11 +219,11 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap banner-grid">
-          <Link className="banner-card" to="/company">
+          <Link className="banner-card banner-card--company" to="/company">
             <p className="eyebrow light">{tx('companyBanner.kicker')}</p>
             <h2>{tx('companyBanner.title')}</h2>
           </Link>
-          <Link className="banner-card" to="/faq">
+          <Link className="banner-card banner-card--faq" to="/faq">
             <p className="eyebrow light">{tx('faqBanner.kicker')}</p>
             <h2>{tx('faqBanner.title')}</h2>
           </Link>
