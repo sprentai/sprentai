@@ -1066,6 +1066,11 @@ ul {
   opacity: 0.7;
 }
 
+.site-footer .social-links,
+.contact-social .social-links {
+  margin-top: 0;
+}
+
 .site-footer .social-links a:hover,
 .contact-social .social-links a:hover,
 .table .social-links a:hover {

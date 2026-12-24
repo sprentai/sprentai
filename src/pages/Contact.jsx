@@ -27,7 +27,6 @@ export default function Contact() {
             </p>
             <p>{company.hours}</p>
             <div className="contact-social">
-              <p className="eyebrow">{tx('footer.social')}</p>
               <SocialLinks />
             </div>
           </div>
@@ -71,3 +70,5 @@ export default function Contact() {
     </>
   )
 }
+
+
