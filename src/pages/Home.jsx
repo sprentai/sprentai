@@ -26,7 +26,7 @@ export default function Home() {
               <p className="eyebrow light">{tx('hero.en')}</p>
             </div>
             <p className="hero__with">
-              <em>with Training.</em>
+              <em>with Training</em>
             </p>
           </div>
           <p className="hero__sub">{tx('hero.sub')}</p>
@@ -49,7 +49,7 @@ export default function Home() {
               {tx('about.title2')}
             </h2>
             <p className="about__sub">
-              Innovation Begins <em>with Training.</em>
+              Innovation Begins <em>with Training</em>
             </p>
           </div>
         </div>
