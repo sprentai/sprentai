@@ -160,18 +160,6 @@ export const teamMembers = [
   },
   {
     id: 'member-03',
-    photo: '/team/ryan-salazar.svg',
-    name: 'Ryan Salazar',
-    role: 'Senior Fullstack Engineer',
-    bio: 'Builds annotation consoles, review queues, and production tools around the training workflow.',
-    socials: [
-      { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/ryan-salazar-5363531a/' },
-      { id: 'x', name: 'X', href: 'https://x.com/ryansalazar' },
-      { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/ryan.salazar.549' },
-    ],
-  },
-  {
-    id: 'member-04',
     photo: '/team/Igor-blazhievskyi.svg',
     name: 'Igor Blazhievskyi',
     role: 'Senior Software Engineer',
@@ -180,6 +168,18 @@ export const teamMembers = [
       { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/igor-blazhievskiy-854584383/' },
       { id: 'x', name: 'X', href: 'https://x.com/igorblazhievskyi' },
       { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/igor.blazhievskyi' },
+    ],
+  },
+  {
+    id: 'member-04',
+    photo: '/team/ryan-salazar.svg',
+    name: 'Ryan Salazar',
+    role: 'Senior Fullstack Engineer',
+    bio: 'Builds annotation consoles, review queues, and production tools around the training workflow.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/ryan-salazar-5363531a/' },
+      { id: 'x', name: 'X', href: 'https://x.com/ryansalazar' },
+      { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/ryan.salazar.549' },
     ],
   },
   {
