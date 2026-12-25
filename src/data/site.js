@@ -172,14 +172,14 @@ export const teamMembers = [
   },
   {
     id: 'member-04',
-    photo: '/team/member-04.svg',
-    name: 'Team member 04',
-    role: 'Quality and audit',
-    bio: 'Runs sampled audits, disagreement review, and guideline updates after live project evidence.',
+    photo: '/team/Igor-blazhievskyi.svg',
+    name: 'Igor Blazhievskyi',
+    role: 'Senior Software Engineer',
+    bio: 'Architects the services and data pipelines that keep labeling, review, and evaluation connected in production.',
     socials: [
-      { id: 'linkedin', name: 'LinkedIn', href: '' },
-      { id: 'x', name: 'X', href: '' },
-      { id: 'facebook', name: 'Facebook', href: '' },
+      { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/igor-blazhievskiy-854584383/' },
+      { id: 'x', name: 'X', href: 'https://x.com/igorblazhievskyi' },
+      { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/igor.blazhievskyi' },
     ],
   },
   {
