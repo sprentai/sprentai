@@ -172,6 +172,18 @@ export const teamMembers = [
   },
   {
     id: 'member-04',
+    photo: '/team/Ihsan-faridi.svg',
+    name: 'Ihsan Faridi',
+    role: 'AI-Powered Fullstack Developer',
+    bio: 'Develops the AI-powered tools and platforms that enable AI training operations and model evaluation.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/ihsan-faridi/' },
+      { id: 'x', name: 'X', href: 'https://x.com/ihsanfaridi' },
+      { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/ihsan.faridi' },
+    ],
+  },
+  {
+    id: 'member-05',
     photo: '/team/ryan-salazar.svg',
     name: 'Ryan Salazar',
     role: 'Senior Fullstack Engineer',
@@ -180,18 +192,6 @@ export const teamMembers = [
       { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/ryan-salazar-5363531a/' },
       { id: 'x', name: 'X', href: 'https://x.com/ryansalazar' },
       { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/ryan.salazar.549' },
-    ],
-  },
-  {
-    id: 'member-05',
-    photo: '/team/member-05.svg',
-    name: 'Team member 05',
-    role: 'Client delivery',
-    bio: 'Keeps pilots, staffing, and launch support aligned with the same quality bar from first sample to production.',
-    socials: [
-      { id: 'linkedin', name: 'LinkedIn', href: '' },
-      { id: 'x', name: 'X', href: '' },
-      { id: 'facebook', name: 'Facebook', href: '' },
     ],
   },
 ]
