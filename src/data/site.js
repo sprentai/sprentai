@@ -148,14 +148,14 @@ export const teamMembers = [
   },
   {
     id: 'member-02',
-    photo: '/team/member-02.svg',
-    name: 'Team member 02',
-    role: 'Model evaluation',
-    bio: 'Designs task benches, gold sets, and release scoring for language, vision, and agent systems.',
+    photo: '/team/Kacper-Warchol.svg',
+    name: 'Kacper Warchol',
+    role: 'Fullstack AI Education Engineer',
+    bio: 'Builds the learning platforms and practice tools that teach AI guidelines, review, and evaluation to new teams.',
     socials: [
-      { id: 'linkedin', name: 'LinkedIn', href: '' },
-      { id: 'x', name: 'X', href: '' },
-      { id: 'facebook', name: 'Facebook', href: '' },
+      { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/kacper-warchol-461918458/' },
+      { id: 'x', name: 'X', href: 'https://x.com/KacperWarchol' },
+      { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/kacper.warchol' },
     ],
   },
   {
