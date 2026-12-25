@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import AboutUsSlider from '../components/AboutUsSlider.jsx'
 import { useLang } from '../context/LanguageContext.jsx'
 import { columnItems, domains, newsItems, services } from '../data/site.js'
 
@@ -273,6 +274,17 @@ export default function Home() {
               {tx('column.more')}
             </Link>
           </p>
+        </div>
+      </section>
+
+      <section className="section cream team-section">
+        <div className="wrap">
+          <div className="section-head">
+            <p className="eyebrow">{tx('team.label')}</p>
+            <h2>{tx('team.title')}</h2>
+            <p className="lead">{tx('team.lead')}</p>
+          </div>
+          <AboutUsSlider />
         </div>
       </section>
     </>

@@ -40,10 +40,10 @@ function SocialIcon({ id }) {
   )
 }
 
-export default function SocialLinks({ className = '' }) {
+export default function SocialLinks({ className = '', links = socialLinks }) {
   return (
     <ul className={`social-links ${className}`.trim()}>
-      {socialLinks.map((item) => {
+      {links.map((item) => {
         const href = item.href.trim()
         const icon = <SocialIcon id={item.id} />
 
