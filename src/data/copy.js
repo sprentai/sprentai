@@ -17,14 +17,14 @@ export const copy = {
     'nav.sitemap': 'Sitemap',
     'cta.trial': 'Start with a free training pilot',
     'hero.kicker': 'Innovation Begins',
-    'hero.with': 'with Training.',
-    'hero.line1': 'The last mile of model quality.',
-    'hero.line2': 'The next form of software.',
-    'hero.en': 'Training, Reimagined. Software, Evolved.',
-    'hero.sub': 'AI training operations that change how production models are finished.',
+    'hero.with': 'with Training',
+    'hero.line1': 'The last mile of model quality',
+    'hero.line2': 'The next form of software',
+    'hero.en': 'Training, Reimagined. Software, Evolved',
+    'hero.sub': 'AI training operations that change how production models are finished',
     'about.title1': 'Expert judgment,',
-    'about.title2': 'made repeatable by software.',
-    'about.sub': 'Innovation Begins with Training.',
+    'about.title2': 'made repeatable by software',
+    'about.sub': 'Innovation Begins with Training',
     'about.p1': 'Advanced models. Faster product cycles.',
     'about.p2':
       'As AI systems move into real operations, the last mile — training data, evaluation, and human review — is still treated as a side task.',
@@ -54,7 +54,7 @@ export const copy = {
       'Most teams split product engineering, annotation vendors, and evaluation into separate contracts. SprentAI can carry a workflow from tool design through labeling, review, and model scoring.',
     'strength.2.body2':
       'That reduces handoff loss, shortens launch prep, and keeps the same quality definition from the first pilot to production.',
-    'strength.3.title': 'Custom workflows shaped around your model, data, and risk',
+    'strength.3.title': 'Custom workflow shaped around your model, data, and risk',
     'strength.3.body':
       'Existing tools, private taxonomies, security constraints, and sudden spec changes are all part of real delivery. We adapt the console, the rubric, and the staffing model to the work in front of us.',
     'strength.3.body2':
@@ -97,7 +97,7 @@ export const copy = {
     'cases.label': 'Cases',
     'cases.title': 'Delivery record',
     'cases.body':
-      'SprentAI supports teams that cannot ship on unverified labels: language products, vision systems, internal copilots, and regulated workflows. Difficult tasks are scoped with a pilot first.',
+      'SprentAI supports teams that cannot ship on unverified labels: language products, vision systems, internal copilots, and regulated workflow. Difficult tasks are scoped with a pilot first.',
     'cases.more': 'View case studies',
     'cases.soon': 'Case notes are being prepared',
     'cases.soonSub': 'Selected delivery stories will appear here.',

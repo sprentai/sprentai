@@ -88,7 +88,7 @@ export const columnItems = [
     slug: 'multimodal-annotation',
     date: '2025.06.18',
     tags: ['Multimodal', 'Annotation'],
-    title: 'Multimodal labeling without broken context: image, audio, and document workflows',
+    title: 'Multimodal labeling without broken context: image, audio, and document workflow',
     excerpt: 'Cross-modal tasks fail when each asset is labeled in isolation. Here is a tighter operating model.',
   },
   {
