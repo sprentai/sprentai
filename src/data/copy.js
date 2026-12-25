@@ -125,6 +125,7 @@ export const copy = {
     'team.lead': 'A small delivery team for software, training operations, evaluation, and launch support.',
     'team.prev': 'Previous profile',
     'team.next': 'Next profile',
+    'team.scroll': 'Team profiles',
     'contact.label': 'Contact Us',
     'contact.title': 'Contact',
     'contact.head': 'Finish the model with the same care as the product.',
