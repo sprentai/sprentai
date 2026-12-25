@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="Team member 03">
+  <rect width="640" height="800" fill="#efe8dc"/>
+  <circle cx="320" cy="292" r="118" fill="#d4c4ae"/>
+  <path d="M118 800c18-168 92-248 202-248s184 80 202 248" fill="#d4c4ae"/>
+  <text x="320" y="312" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="72" font-weight="700" fill="#1e1f21">03</text>
+</svg>

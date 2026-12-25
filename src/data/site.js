@@ -130,6 +130,72 @@ export const services = [
   },
 ]
 
+// Update only these profile fields after photos and accounts are ready.
+// photo: replace the SVG path with a real portrait file.
+// socials.href: paste the full profile URL. Leave empty until then.
+export const teamMembers = [
+  {
+    id: 'member-01',
+    photo: '/team/member-01.svg',
+    name: 'Team member 01',
+    role: 'Training operations',
+    bio: 'Leads labeling, review, and calibration so every dataset follows one quality definition.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: '' },
+      { id: 'x', name: 'X', href: '' },
+      { id: 'facebook', name: 'Facebook', href: '' },
+    ],
+  },
+  {
+    id: 'member-02',
+    photo: '/team/member-02.svg',
+    name: 'Team member 02',
+    role: 'Model evaluation',
+    bio: 'Designs task benches, gold sets, and release scoring for language, vision, and agent systems.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: '' },
+      { id: 'x', name: 'X', href: '' },
+      { id: 'facebook', name: 'Facebook', href: '' },
+    ],
+  },
+  {
+    id: 'member-03',
+    photo: '/team/ryan-salazar.svg',
+    name: 'Ryan Salazar',
+    role: 'Senior Fullstack Engineer',
+    bio: 'Builds annotation consoles, review queues, and production tools around the training workflow.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/ryan-salazar-5363531a/' },
+      { id: 'x', name: 'X', href: 'https://x.com/ryansalazar' },
+      { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/ryan.salazar.549' },
+    ],
+  },
+  {
+    id: 'member-04',
+    photo: '/team/member-04.svg',
+    name: 'Team member 04',
+    role: 'Quality and audit',
+    bio: 'Runs sampled audits, disagreement review, and guideline updates after live project evidence.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: '' },
+      { id: 'x', name: 'X', href: '' },
+      { id: 'facebook', name: 'Facebook', href: '' },
+    ],
+  },
+  {
+    id: 'member-05',
+    photo: '/team/member-05.svg',
+    name: 'Team member 05',
+    role: 'Client delivery',
+    bio: 'Keeps pilots, staffing, and launch support aligned with the same quality bar from first sample to production.',
+    socials: [
+      { id: 'linkedin', name: 'LinkedIn', href: '' },
+      { id: 'x', name: 'X', href: '' },
+      { id: 'facebook', name: 'Facebook', href: '' },
+    ],
+  },
+]
+
 export const domains = [
   {
     slug: 'language',
